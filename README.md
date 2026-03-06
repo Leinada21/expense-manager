@@ -30,7 +30,7 @@ The goal of this project is to help users track their spending, organize expense
 
 1. Clone the repository:
 
-git clone https://github.com/Leinada21/expense-manager.git
+git clone https://github.com/LeinadaMisku/expense-manager.git
 
 2. Move the folder into `xampp/htdocs`
 
@@ -47,8 +47,6 @@ http://localhost/expense-manager
 ## About this project
 
 This project is a basic full-stack web application developed using PHP and MySQL for backend functionality, HTML, CSS and JavaScript for the frontend interface.
-
 It implements full CRUD operations for managing expenses and includes user authentication, session handling, and budget tracking features. The application also focuses on creating a clean and user-friendly interface using custom CSS styling.
-
 The main purpose of this project was to practice building a complete web application that connects frontend design with backend logic and database management.
 
